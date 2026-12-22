@@ -9,8 +9,16 @@ luôn cho đáp án đúng.
 
 | Thành viên | GitHub | Nhiệm vụ |
 |---|---|---|
-| Đoàn Minh Hân | [@handoan31231025536-del](https://github.com/handoan31231025536-del) |Nghiên cứu đề tài, Viết code (toàn bộ các file `.py`), làm slide, thuyết trình, viết luận |
+| Đoàn Minh Hân | [@handoan31231025536-del](https://github.com/handoan31231025536-del) | Viết code (toàn bộ các file `.py`), làm slide, thuyết trình |
+| Nguyễn Ngọc Như Ý | [@nhuy38](https://github.com/nhuy38) | Nghiên cứu đề tài (bài toán luồng cực đại; SA, Local Beam, Đom đóm, Edmonds-Karp), làm slide, thuyết trình |
 
+Phân công trong bài thuyết trình:
+
+| Phần | Người trình bày |
+|---|---|
+| Mở đầu, Bài toán | Nguyễn Ngọc Như Ý |
+| Dữ liệu, Biểu diễn, SA + Local Beam, Giao diện | Đoàn Minh Hân |
+| Đom đóm, So sánh, Kết luận | Nguyễn Ngọc Như Ý |
 
 ## Bài toán
 
