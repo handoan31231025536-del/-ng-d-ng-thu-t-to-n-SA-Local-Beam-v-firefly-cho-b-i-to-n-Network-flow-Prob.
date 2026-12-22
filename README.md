@@ -9,7 +9,7 @@ luôn cho đáp án đúng.
 
 | Thành viên | GitHub | Nhiệm vụ |
 |---|---|---|
-| Đoàn Minh Hân | [@TEN_GITHUB_HAN](https://github.com/TEN_GITHUB_HAN) | Viết code (toàn bộ các file `.py`), làm slide, thuyết trình |
+| Đoàn Minh Hân | [@TEN_GITHUB_HAN](Handoan31231025536-del) | Viết code (toàn bộ các file `.py`), làm slide, thuyết trình |
 | Nguyễn Ngọc Như Ý | [@TEN_GITHUB_Y](https://github.com/TEN_GITHUB_Y) | Nghiên cứu đề tài (bài toán luồng cực đại; SA, Local Beam, Đom đóm, Edmonds-Karp), làm slide, thuyết trình |
 
 Phân công trong bài thuyết trình:
