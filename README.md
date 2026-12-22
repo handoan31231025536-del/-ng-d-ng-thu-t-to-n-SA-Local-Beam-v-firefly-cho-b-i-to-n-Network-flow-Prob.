@@ -57,8 +57,7 @@ python demo_cli.py    # chạy bản dòng lệnh
 - Hàm điểm (càng thấp càng tốt) = 2 × quá tải − tổng luồng.
 - Láng giềng = chuyển đơn vị giữa hai đường, thêm vào một đường, hoặc bớt khỏi một đường.
 - Vị trí một con đom đóm = một số trong [0, 1] cho mỗi đường; `decode` phục vụ các đường
-  theo thứ hạng và không bao giờ vượt sức chứa còn lại, nên phương án luôn hợp lệ.
-
+  theo 
 ## Cách dùng simpleai (sa_beam.py)
 
 `simpleai` có `beam` và `simulated_annealing` riêng nhưng không có bản kết hợp. Cả hai đều
@@ -68,15 +67,5 @@ hàm mở rộng riêng và cắm vào đó:
     thư viện : SearchProblem, nút tìm kiếm, hàng đợi beam, vòng lặp chính
     nhóm viết: MaxFlowSearch (bài toán), sa_beam_expander (bộ lọc SA + bể chung)
 
-## Kết quả thí nghiệm
 
-4 đồ thị ngẫu nhiên (6, 10, 15, 20 đỉnh), mỗi thuật toán chạy 10 lần trên mỗi đồ thị.
 
-| Đồ thị | Cực đại | SA + Local Beam đạt | Đom đóm đạt | SA (giây/lượt) | Đom đóm (giây/lượt) |
-|---|---|---|---|---|---|
-| 6 đỉnh, 12 cạnh | 3 | 10/10 | 10/10 | 0,44 | 0,43 |
-| 10 đỉnh, 30 cạnh | 10 | 10/10 | 10/10 | 0,52 | 1,31 |
-| 15 đỉnh, 60 cạnh | 26 | 8/10 | 10/10 | 0,66 | 3,04 |
-| 20 đỉnh, 90 cạnh | 14 | 10/10 | 10/10 | 0,86 | 3,60 |
-
-Edmonds-Karp cần chưa đến 0,0002 giây trên cả 4 đồ thị.
